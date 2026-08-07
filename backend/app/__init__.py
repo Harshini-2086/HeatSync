@@ -1,0 +1,2 @@
+"""HeatSync AI backend package."""
+

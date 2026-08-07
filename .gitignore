@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/.testdeps/
+backend/.env
+
+# JavaScript / Expo
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/.env
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+
